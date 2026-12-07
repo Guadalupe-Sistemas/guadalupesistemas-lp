@@ -54,13 +54,21 @@ Cluster Sistemas:
 
 - [Como escolher uma empresa de desenvolvimento de sistemas](https://guadalupesistemas.com.br/blog/como-escolher-empresa-de-desenvolvimento-de-sistemas/)
 - [Como transformar uma planilha em sistema](https://guadalupesistemas.com.br/blog/como-transformar-planilha-em-sistema/)
-- [Sistema para clínica: quando o pronto basta e quando falha](https://guadalupesistemas.com.br/blog/sistema-para-clinica-pronto-ou-sob-medida/)
 
-Cluster WhatsApp e CRM:
+Cluster WhatsApp, API e CRM:
 
 - [Como automatizar o WhatsApp da sua empresa do jeito certo](https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/)
+- [API Oficial do WhatsApp Business: quando a empresa precisa](https://guadalupesistemas.com.br/blog/whatsapp-business-api-oficial-para-empresas/)
 - [Como integrar CRM e WhatsApp para não perder leads](https://guadalupesistemas.com.br/blog/integrar-crm-com-whatsapp/)
+- [Chatbot, ManyChat, n8n ou Agente de IA: o que escolher?](https://guadalupesistemas.com.br/blog/chatbot-n8n-manychat-ou-agente-de-ia/)
+- [Quanto custa automatizar o WhatsApp e o atendimento?](https://guadalupesistemas.com.br/blog/quanto-custa-automatizar-atendimento-whatsapp/)
 - [O guia simples para organizar o atendimento via WhatsApp](https://guadalupesistemas.com.br/blog/organizar-atendimento-whatsapp/)
+
+Cluster Clínicas e Saúde:
+
+- [Sistema para clínica: quando o pronto basta e quando falha](https://guadalupesistemas.com.br/blog/sistema-para-clinica-pronto-ou-sob-medida/)
+- [IA para clínicas: o que automatizar sem ferir regras éticas](https://guadalupesistemas.com.br/blog/ia-para-clinicas-o-que-e-permitido/)
+- [Como reduzir faltas de pacientes com confirmação no WhatsApp](https://guadalupesistemas.com.br/blog/como-reduzir-faltas-em-clinicas-com-whatsapp/)
 
 Demais artigos:
 

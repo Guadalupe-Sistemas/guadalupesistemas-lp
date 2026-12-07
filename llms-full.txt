@@ -135,6 +135,26 @@ Apenas resultados medidos em projetos entregues. Nomes de clientes não são div
 
 Índice: https://guadalupesistemas.com.br/blog/
 
+### API Oficial do WhatsApp Business: quando a empresa precisa
+https://guadalupesistemas.com.br/blog/whatsapp-business-api-oficial-para-empresas/
+- **Resumo:** diferencia o aplicativo gratuito, conexões não oficiais por QR Code e a WhatsApp Business API oficial da Meta; lista cinco sinais para migrar, explica janela de 24 horas e templates aprovados, e aponta cuidados práticos na migração do número comercial.
+
+### Chatbot, ManyChat, n8n ou Agente de IA: o que escolher?
+https://guadalupesistemas.com.br/blog/chatbot-n8n-manychat-ou-agente-de-ia/
+- **Resumo:** compara plataformas visuais de marketing/funil (ManyChat, Kommo), orquestradores de fluxo (n8n, Make) e agentes de IA integrados à operação, com critérios claros de quando escolher cada camada sem desperdício.
+
+### Quanto custa automatizar o WhatsApp e o atendimento?
+https://guadalupesistemas.com.br/blog/quanto-custa-automatizar-atendimento-whatsapp/
+- **Resumo:** detalha as quatro peças de custo de qualquer projeto de WhatsApp (diagnóstico e implantação, canal oficial/multiatendimento, consumo de IA e manutenção), alerta sobre custos escondidos e ensina a calcular o retorno sobre horas economizadas e horários preservados.
+
+### IA para clínicas: o que automatizar sem ferir regras éticas
+https://guadalupesistemas.com.br/blog/ia-para-clinicas-o-que-e-permitido/
+- **Resumo:** traça a fronteira entre rotina administrativa (confirmação, agenda, dúvidas operacionais, preparo de exames e retorno) e julgamento clínico (proibido para IA), além de abordar minimização de dados sensíveis e LGPD na saúde.
+
+### Como reduzir faltas de pacientes com confirmação no WhatsApp
+https://guadalupesistemas.com.br/blog/como-reduzir-faltas-em-clinicas-com-whatsapp/
+- **Resumo:** apresenta o fluxo em três etapas para reduzir no-show em consultórios e clínicas — confirmação com 48h de antecedência, lembrete curto 3h antes e acionamento de lista de espera —, além de remarcação sem atrito e quatro métricas mensais de acompanhamento.
+
 ### Como automatizar o WhatsApp da sua empresa do jeito certo
 https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/
 - **Resumo:** explica por que menus numerados irritam o cliente, os três níveis de automação no WhatsApp (respostas rápidas, fluxos com regras e agente de IA), o que automatizar primeiro (primeira resposta fora do horário, confirmação de agenda, qualificação e follow-up), os riscos de conexões não oficiais versus WhatsApp Business API oficial e um roteiro de implantação em 4 passos.

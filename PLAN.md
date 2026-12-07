@@ -201,15 +201,15 @@ Após varredura de buscas reais no Brasil via Google Trends (dezembro/2026), as 
 ### Onda 1 — Cluster WhatsApp, API e CRM (Maior tração imediata)
 Todos linkam `/automacao-de-whatsapp/`, `/solucoes/agentes-de-ia/` ou `/solucoes/automacao-de-processos/` e recebem link de volta pelo bloco "Veja também".
 - [x] Como automatizar o WhatsApp da sua empresa do jeito certo (`/blog/como-automatizar-whatsapp-da-empresa/`)
-- [ ] API Oficial do WhatsApp Business: quando a empresa precisa (`/blog/whatsapp-business-api-oficial-para-empresas/`)
+- [x] API Oficial do WhatsApp Business: quando a empresa precisa (`/blog/whatsapp-business-api-oficial-para-empresas/`)
 - [x] Como integrar CRM e WhatsApp para não perder leads (`/blog/integrar-crm-com-whatsapp/` — substitui *"Automação comercial: do lead ao fechamento"*)
-- [ ] Chatbot, ManyChat, n8n ou Agente de IA: o que escolher? (`/blog/chatbot-n8n-manychat-ou-agente-de-ia/`)
-- [ ] Quanto custa automatizar o WhatsApp e o atendimento? (`/blog/quanto-custa-automatizar-atendimento-whatsapp/` — linka para `/quanto-custa-um-sistema-personalizado/` sem repetir tabela de preços)
+- [x] Chatbot, ManyChat, n8n ou Agente de IA: o que escolher? (`/blog/chatbot-n8n-manychat-ou-agente-de-ia/`)
+- [x] Quanto custa automatizar o WhatsApp e o atendimento? (`/blog/quanto-custa-automatizar-atendimento-whatsapp/` — linka para `/quanto-custa-um-sistema-personalizado/` sem repetir tabela de preços)
 
 ### Onda 2 — Cluster Clínicas e Saúde (Alto volume comercial)
 - [x] Sistema para clínica: quando o pronto basta e quando falha (`/blog/sistema-para-clinica-pronto-ou-sob-medida/`)
-- [ ] IA para clínicas: o que automatizar sem ferir regras éticas (`/blog/ia-para-clinicas-o-que-e-permitido/`)
-- [ ] Como reduzir faltas de pacientes com confirmação no WhatsApp (`/blog/como-reduzir-faltas-em-clinicas-com-whatsapp/`)
+- [x] IA para clínicas: o que automatizar sem ferir regras éticas (`/blog/ia-para-clinicas-o-que-e-permitido/`)
+- [x] Como reduzir faltas de pacientes com confirmação no WhatsApp (`/blog/como-reduzir-faltas-em-clinicas-com-whatsapp/`)
 
 ## 📌 Fase 5: Ondas 3 e 4 — Engenharia, Documentos e Sistemas Sob Medida
 
