@@ -191,6 +191,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const REVEAL_SELECTORS = [
     ".challenge-card",
     ".service-card",
+    ".bento-card",
+    ".scenario-card",
+    ".diagnostico-offer-card",
     ".glass-card",
     ".step-item",
     ".case-card",
@@ -200,6 +203,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ".section-header",
     ".about-content",
     ".faq-container",
+    ".faq-container-centered",
     ".form-wrapper",
     ".testimonial-content",
     ".diagnostico-item",
@@ -230,7 +234,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Apply stagger to known grid containers
   document
     .querySelectorAll(
-      ".services-grid, .challenges-grid, .challenges-grid-3, .challenges-grid-2, .cases-grid, .tech-grid, .blog-grid, .diagnostico-deliverables, .audience-grid, .scenario-grid"
+      ".services-grid, .bento-grid, .challenges-grid, .challenges-grid-3, .challenges-grid-2, .cases-grid, .tech-grid, .blog-grid, .diagnostico-deliverables, .audience-grid, .scenario-grid"
     )
     .forEach(applyStagger);
 
@@ -276,6 +280,8 @@ document.addEventListener("DOMContentLoaded", () => {
       faqItems.forEach((other) => {
         if (other !== item) {
           other.classList.remove("active");
+          const otherBtn = other.querySelector(".faq-question");
+          if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
           const otherAnswer = other.querySelector(".faq-answer");
           if (otherAnswer) otherAnswer.style.maxHeight = null;
         }
@@ -283,6 +289,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Toggle current item
       item.classList.toggle("active", !isActive);
+      question.setAttribute("aria-expanded", String(!isActive));
 
       const answer = item.querySelector(".faq-answer");
       if (answer) {
@@ -510,7 +517,33 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ==========================================================
-     10. COUNTER ANIMATION (Numbers Section)
+     10. PRACTICE TABS (Na Prática – estilo DayInLife)
+     ========================================================== */
+  const practiceTabs = document.querySelectorAll("[data-practice-tab]");
+  const practicePanels = document.querySelectorAll("[data-practice-panel]");
+
+  if (practiceTabs.length > 0 && practicePanels.length > 0) {
+    practiceTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const target = tab.getAttribute("data-practice-tab");
+        if (!target) return;
+
+        practiceTabs.forEach((btn) => {
+          const isMatch = btn === tab;
+          btn.classList.toggle("active", isMatch);
+          btn.setAttribute("aria-selected", String(isMatch));
+        });
+
+        practicePanels.forEach((panel) => {
+          const isMatch = panel.getAttribute("data-practice-panel") === target;
+          panel.classList.toggle("active", isMatch);
+        });
+      });
+    });
+  }
+
+  /* ==========================================================
+     11. COUNTER ANIMATION (Numbers Section)
      ========================================================== */
   const counterElements = document.querySelectorAll(".counter-value");
   let countersAnimated = false;

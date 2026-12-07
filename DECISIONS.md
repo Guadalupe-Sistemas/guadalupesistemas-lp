@@ -192,3 +192,20 @@ Adotada a **opção 3**. O site foi de 24 para 37 URLs, sem nenhuma competindo c
 - **`Organization` virou `ProfessionalService`** com `areaServed` explícito. `address` e `addressLocality` continuam ausentes porque a cidade-sede ainda é pendência do cliente: melhor não declarar do que declarar errado.
 - **Três clusters de conteúdo, com links nos dois sentidos.** Oito artigos novos, cada um linkando o pilar no meio do texto e recebendo link de volta pelo "Veja também". As páginas que falam de preço linkam entre si em vez de repetir conteúdo — o mesmo cuidado com canibalização aplicado dentro do blog. Foi por isso que o artigo previsto "Sistema próprio ou software pronto?" foi trocado por "Como escolher uma empresa de desenvolvimento de sistemas": a comparação já era o miolo de um artigo publicado.
 - **Nenhuma faixa de preço de projeto foi publicada.** A página de custo explica os oito fatores que formam o valor e o método de orçamento, e só publica a única cifra verificável — o diagnóstico a partir de R$ 2.500. Faixa por porte de projeto ficou em `<!-- TODO -->`. Pela mesma regra, os blocos "Como esse número foi medido" nas páginas de caso dizem o que é verificável hoje e deixam período e base de cálculo pendentes, em vez de inventar uma metodologia plausível.
+
+---
+
+## 🎨 12. Design System v3 — Reaplicação UI/UX do Projeto Cerimonial e Copy Direcionada (Dezembro/2026)
+
+### Contexto
+A versão anterior da home acumulava 14 blocos longos, com repetição dos mesmos três segmentos e casos em seções sucessivas (`#cenarios`, `#desafios`, `#servicos`, `#casos`, `#resultados` e `#relatos`), além de estética escura pesada no Hero e excesso de texto corrido. Paralelamente, o produto próprio `projeto-cerimonial` consolidou um sistema visual limpo, leve e altamente escaneável, centrado em demonstração prática logo na primeira dobra.
+
+### Decisão & Racional
+1. **Unificação Visual (Design System v3):**
+   - Adotou-se integralmente a paleta clara e contemporânea do `projeto-cerimonial` (`#f8f9fa` canvas, `#ffffff` superfície, `#f3f5f7` superfícies suaves, `#111111` tinta e pílulas primárias, `#5f6368` texto secundário, `#8e35b0 → #d64592` gradiente de destaque, `#116b49` indicadores positivos e `.lp-mesh-banner` lilás/rosa no showcase do Hero).
+   - Substituiu-se o par externo `Sora + Inter` pela fonte `Google Sans` auto-hospedada em `/assets/fonts/` (`woff2`), eliminando requisições externas de fonte e garantindo consistência total com o ecossistema da marca.
+   - Adotou-se a barra de navegação flutuante em pílula, o painel visual no Hero, as abas interativas em `#na-pratica`, o Bento Grid em `#servicos`, o layout dividido de oferta em `#diagnostico`, os cards arredondados em `#faq`, o banner escuro `#111111` no CTA final e o rodapé claro em todas as 37 páginas.
+   - Tokens antigos (`--violet-500`, `--navy-950`, `--ink-900`, etc.) permaneceram mapeados como aliases para manter 100% das páginas internas coerentes sem quebra de estilo.
+2. **Enxugamento e Clareza da Copy na Home:**
+   - Redução de 14 para 10 blocos focados em decisão, consolidando dores e cenários em `#cenarios`, demonstração prática em `#na-pratica` e métricas animadas + casos reais em `#casos` (mantendo `.numbers-section` e `.number-source`).
+   - Preservação integral da regra de prova social verificável (Decisão 10), do H1 de entidade (Decisão 11) e da correspondência exata do `FAQPage` JSON-LD.

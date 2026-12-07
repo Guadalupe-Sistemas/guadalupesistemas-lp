@@ -35,7 +35,7 @@ Ao interagir com este repositório, o agente de IA ou desenvolvedor humano deve 
 5. **Mantenha os arquivos de IA e SEO sincronizados:**
    - Ao adicionar ou renomear páginas, atualize imediatamente o `sitemap.xml`, `llms.txt` e `llms-full.txt`.
 6. **Respeite o Design System (`css/styles.css`):**
-   - Sempre utilize as variáveis CSS declaradas no `:root` (ex.: `--violet-500`, `--navy-950`, `--font-heading`, `--font-body`). Não adicione cores arbitrárias *hardcoded* ou estilos *inline*.
+   - Sempre utilize as variáveis CSS declaradas no `:root` (ex.: `--lp-bg`, `--lp-surface`, `--lp-ink`, `--lp-ink-muted`, `--lp-lilac-text`, `--lp-emerald`, `--font-sans`). Não adicione cores arbitrárias *hardcoded* ou estilos *inline*.
 7. **Preserve a conformidade LGPD e Analytics:**
    - O Google Analytics (gtag.js) **nunca** deve ser carregado diretamente no `<head>` sem passar pelo controle do banner de cookies (`js/cookie-consent.js`).
 8. **SEGURANÇA E ZERO CREDENCIAIS NO REPOSITÓRIO:**

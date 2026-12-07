@@ -89,25 +89,22 @@ Cada artigo linka a página-pilar correspondente no meio do texto, e cada pilar 
 
 ## 📑 3. Estrutura de Seções da Home (`index.html`)
 
-A home foi reorganizada para ordem de decisão: o visitante se identifica, reconhece o problema, vê a solução e a prova, e só então encontra o formulário. São **13 seções**, todas com `id`.
+A home segue ordem de decisão direta e escaneável, com demonstração visual acima da dobra e copy enxuta (sem redundância entre dores, casos e números). São **10 blocos**:
 
 | # | `id` | Seção | Papel |
 | :-- | :--- | :--- | :--- |
-| 1 | `#inicio` | Hero | H1 de entidade — "IA, automação e sistemas sob medida para empresas" — + CTA "Fazer meu diagnóstico" |
-| 2 | `#cenarios` | Escolha seu cenário | 3 cards → `/para-clinicas/`, `/para-engenharia/`, `/solucoes/` |
-| 3 | `#desafios` | Desafios | 8 dores em 3 grupos (clínicas, engenharia, geral) |
-| 4 | `#servicos` | Escada de serviços | 5 cards, cada um linkando para sua página em `/solucoes/` |
-| 5 | `#casos` | Casos reais | 3 cards, cada um linkando para `/casos/<slug>/` |
-| 6 | `#diagnostico` | Diagnóstico de IA | Oferta de entrada, a partir de R$ 2.500 |
-| 7 | `#como-funciona` | Método em 4 passos | Bate-papo → Planejamento → Construção → Acompanhamento |
-| 8 | `#resultados` | Números | Contadores 90% / 5 min-dia / 100%, cada um com link `.number-source` para o caso que o originou |
-| 9 | `#relatos` | Relatos por segmento | Carrossel sem nome ou foto fabricados |
-| 10 | `#por-que` | Por que a Guadalupe | 4 diferenciais concretos |
-| 11 | `#faq` | FAQ | Accordion de 5 objeções, espelhado no JSON-LD `FAQPage` |
-| 12 | `#formulario` | Formulário | 3 etapas → WhatsApp |
-| 13 | `#blog` | Leitura rápida | 3 artigos + "Ver todos os artigos" |
+| 1 | `#inicio` | Hero + Mesh Showcase | H1 de entidade ("IA, automação e sistemas sob medida para empresas"), CTA "Fazer meu diagnóstico" e painel visual `.lp-mesh-banner` com prévias de WhatsApp e resultados reais |
+| 2 | `#cenarios` | Cenários e Dores | 3 cards diretos por nicho (Clínicas, Engenharia, Empresas) com 3 dores objetivas cada + faixa de chips para frentes principais |
+| 3 | `#na-pratica` | Na prática (Tabs) | Seletor interativo de 4 rotinas (agenda, leads no WhatsApp, normas/RAG, painel de gestão) com prévia de fluxo e link para o caso real |
+| 4 | `#servicos` | Bento Grid de Soluções | Grid assimétrico de 6 cards (2+1 / 1+2 / 2+1) cobrindo Diagnóstico, Agentes de IA, Assistente de Conhecimento, Automação de Processos, Sistemas sob Medida e LGPD |
+| 5 | `#casos` | Casos Reais e Resultados | 3 cards unificando métricas animadas (`90%`, `100%`, `5 min/dia`, classe `.numbers-section`) e links `.number-source` para `/casos/<slug>/` |
+| 6 | `#diagnostico` | Diagnóstico de IA + Processo | Layout 2 colunas: comparativo + 4 passos compactos (`#como-funciona`) à esquerda; card de oferta a partir de R$ 2.500 (abatido no projeto) à direita |
+| 7 | `#faq` | FAQ | Accordion em cards individuais de 5 objeções, espelhado palavra por palavra no JSON-LD `FAQPage` |
+| 8 | `#formulario` | Formulário | 3 etapas com chips e barra de progresso → WhatsApp |
+| 9 | — | CTA Final | Banner escuro (`#111111`) de conversão direta |
+| 10 | `#blog` | Leitura rápida | 3 artigos + "Ver todos os artigos" |
 
-Mais o CTA final (`.cta-final-section`), o nav e o footer.
+Mais o nav flutuante em pílula e o footer claro.
 
 ### Regras que valem para todas as páginas
 
@@ -115,56 +112,61 @@ Mais o CTA final (`.cta-final-section`), o nav e o footer.
 - Contadores só animam dentro de uma `<section class="numbers-section">` — o observador é `document.querySelector(".numbers-section")` e falha em silêncio, imprimindo o valor estático.
 - O valor final do contador fica no HTML (`>90%<`), não `0`. O JS anima de 0 até ele. Sem isso, crawlers e prévias de link leem zero.
 - Todo número de resultado precisa levar à sua origem: na home pelo link `.number-source`, na página de caso pelo bloco "Como esse número foi medido". Enquanto a metodologia não for confirmada pelo cliente, o texto visível diz só o que é verificável e a pendência fica em `<!-- TODO -->`.
-- Toda `.section-dark` que usa `.steps-timeline` depende das regras `.section-dark .step-number` e `.section-dark .step-item h3` — sem elas o anel branco do número e o título ficam ilegíveis sobre o navy.
+- Toda `.section-dark` que usa `.steps-timeline` depende das regras `.section-dark .step-number` e `.section-dark .step-item h3` — sem elas o número e o título ficam ilegíveis sobre o fundo `#111111`.
 
-### Seções que saíram da home
+### Seções que saíram ou foram consolidadas na home
 
 - **Stack tecnológica** (`.tech-section`) migrou para `/sobre/`: pilha técnica não é critério de decisão do comprador.
-- **"Nossa Essência"** foi absorvida por `#por-que` e por `/sobre/`. A foto que a ilustrava era de banco de imagem apresentada como a equipe.
+- **"Nossa Essência"** foi absorvida por `/sobre/`.
+- **Desafios (8 cards), Relatos (carrossel) e Números separados** foram consolidados respectivamente em `#cenarios`, `#na-pratica` e `#casos` para eliminar repetição dos mesmos 3 projetos e reduzir excesso de texto corrido.
 
 ---
 
 ## 🎨 4. Design Tokens e Sistema de Estilos (`css/styles.css`)
 
-### 4.1. Tokens Principais (`:root`)
+### 4.1. Tokens Principais (`:root`) — Design System v3 (Cerimonial / Light-First UI)
 ```css
-/* Paleta de Cores */
---violet-500: #6B4EE8;        /* Acento primário / botões / destaques */
---violet-600: #5B3FD6;        /* Hover de botões primários */
---violet-400: #8B6CF5;        /* Gradientes e bordas sutis */
---violet-300: #B7A6F7;        /* Elementos secundários claros */
+/* Paleta Principal (reaplicada do projeto-cerimonial) */
+--lp-bg: #f8f9fa;             /* Fundo canvas principal */
+--lp-surface: #ffffff;        /* Cards e superfícies elevadas */
+--lp-surface-soft: #f3f5f7;   /* Bento cards, inputs e trilhos */
+--lp-border: #e6e9ee;         /* Bordas finas e divisórias */
 
---navy-950: #0C0A23;          /* Fundo de seções dark (Hero, Tech, Por Que) */
---navy-900: #13112E;          /* Cards escuros e variações */
+--lp-ink: #111111;            /* Títulos, texto forte e pílula primária */
+--lp-ink-muted: #5f6368;      /* Textos corridos e subtítulos */
+--lp-ink-subtle: #9aa0a6;     /* Microcopy e placeholders */
 
---ink-900: #16152B;           /* Títulos em seções claras */
---ink-500: #5C5B70;           /* Textos corridos e parágrafos */
---title-light-color: #9A99AD; /* Subtítulos em seções escuras */
+--lp-lilac: #b975f6;          /* Gradiente promo/progresso */
+--lp-pink: #df66b2;           /* Gradiente promo/progresso */
+--lp-lilac-soft: #f5e9fc;     /* Fundo suave de tags e ícones */
+--lp-lilac-text: #8e35b0;     /* Eyebrows e início do gradiente de texto */
+--lp-magenta: #d64592;        /* Fim do gradiente de texto */
+--lp-emerald: #116b49;        /* Indicadores positivos e economia */
+--lp-emerald-soft: #e4f4ec;   /* Fundo de badges positivos */
+--lp-wa-bubble: #d9fdd3;      /* Bolha de WhatsApp no showcase */
+--lp-wa-canvas: #eef2f5;      /* Fundo de prévia WhatsApp */
 
---gray-100: #F6F6F9;          /* Fundo de seções .section-light */
---lavender-50: #EFEDF7;       /* Fundo de cards suaves */
---white: #FFFFFF;             /* Fundo de seções .section-white e superfícies */
+/* Tipografia (self-hosted em /assets/fonts/) */
+--font-sans: 'Google Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-/* Tipografia */
---font-heading: 'Sora', sans-serif;
---font-body: 'Inter', sans-serif;
-
-/* Efeitos e Transições */
---shadow-soft: 0 10px 30px rgba(20, 20, 40, 0.06);
---shadow-md: 0 16px 40px rgba(20, 20, 40, 0.10);
---shadow-glow: 0 8px 32px rgba(107, 78, 232, 0.25);
---transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+/* Sombras e Bordas */
+--lp-shadow-card: 0 2px 10px rgba(17, 17, 17, 0.04), 0 1px 2px rgba(17, 17, 17, 0.04);
+--lp-shadow-raised: 0 12px 36px rgba(17, 17, 17, 0.08), 0 2px 6px rgba(17, 17, 17, 0.04);
+--radius-pill: 999px;
 ```
+Aliases legados (`--violet-500`, `--navy-950`, `--ink-900`, `--gray-100`, `--font-heading`, `--font-body`) permanecem mapeados para os novos tokens no `:root` para manter compatibilidade com todas as páginas internas.
 
 ### 4.2. Classes de Componentes Essenciais
-- `.btn`: Classe base de botões.
-- `.btn-primary-violet`: Botão com preenchimento violeta e brilho sutil ao hover.
-- `.btn-ghost` / `.btn-outline`: Botões transparentes com borda para ações secundárias.
-- `.challenge-card`: Card com ícone, título e lista de dores específicas por nicho.
-- `.service-card`: Card de serviço com ícone circular violeta e link de ação.
-- `.glass-card`: Card com efeito de vidro translúcido (`backdrop-filter: blur(12px)`).
-- `.faq-item` / `.faq-question` / `.faq-answer`: Estrutura de acordeão com transição de `max-height`.
-- `.multi-step-form` / `.form-step`: Gerenciamento visual das etapas do formulário.
+- `.navbar`: Barra flutuante em pílula (`border-radius: 999px`, `backdrop-filter: blur(12px)`).
+- `.lp-mesh-banner` / `.hero-showcase`: Painel gradiente lilás/rosa com cards flutuantes de prévia no Hero.
+- `.lp-gradient-text`: Texto com gradiente `#8e35b0 → #d64592` usado em destaques do Hero e métricas.
+- `.practice-layout` / `.practice-tab` / `.practice-panel`: Seção interativa "Na prática" com abas e simulação de fluxo.
+- `.bento-grid` / `.bento-card` (`.bento-span-2`, `.bento-span-1`): Grid assimétrico de soluções com prévias visuais.
+- `.diagnostico-split` / `.diagnostico-offer-card` / `.compare-strip`: Seção do Diagnóstico de IA em duas colunas.
+- `.btn` / `.btn-primary-dark` / `.btn-primary-white` / `.btn-outline` / `.btn-ghost`: Botões em pílula (`999px`).
+- `.faq-item` / `.faq-question` / `.faq-answer`: Accordion em cards individuais arredondados (`18px`).
+- `.multi-step-form` / `.form-step` / `.chips-group` / `.chip`: Formulário multi-etapas com chips em pílula.
+- `.cta-banner`: Banner escuro (`#111111`, `border-radius: 32px`) para conversão final.
 
 ---
 
@@ -182,7 +184,8 @@ Ordem de carregamento em toda página: `js/cookie-consent.js` (defer, no `<head>
 | **Ano do rodapé** | Carga da página | Preenche `[data-current-year]` com o ano corrente. |
 | **Smooth Scroll** | Clique em `a[href^="#"]` | Rolagem suave com `NAVBAR_OFFSET = 80px`. Ignora `#` vazio. |
 | **Animações** | `IntersectionObserver` (0.15) | `.reveal` → `.revealed`, com *stagger* de `0.1s * index` nos grids. |
-| **FAQ Accordion** | Clique em `.faq-question` | Anima `maxHeight` e fecha os irmãos. |
+| **FAQ Accordion** | Clique em `.faq-question` | Anima `maxHeight`, alterna `aria-expanded` e fecha os irmãos. |
+| **Practice Tabs** | Clique em `[data-practice-tab]` | Alterna painel ativo em `#na-pratica` (`[data-practice-panel]`) e atualiza `aria-selected`. |
 | **Multi-Step Form** | `.form-next`, `.form-prev`, submit | Valida a etapa antes de avançar. Radios são validados como grupo (`input.value` devolve o atributo mesmo sem seleção, então passariam na checagem comum). O destaque de erro usa `.chips-group`. |
 | **WhatsApp URL** | Submit do formulário | Lê `solucao`, `objetivo`, `nome` e `contato`; delega a montagem a `window.GS.waUrl(origem, mensagem)`. |
 | **Carrossel** | 6000ms ou clique nas bolinhas | Alterna `.active` entre slides, pausa no `mouseenter`. |
@@ -234,7 +237,7 @@ Node puro, sem dependências, **fora do deploy**. Rodar antes de todo commit:
 - **`vercel.json`:** 301 das 4 URLs `.html` antigas para as novas em pasta, `trailingSlash: true`, headers de segurança e cache longo para `/assets/`, `/css/` e `/js/`.
 - **`.vercelignore`:** remove `partials/`, `tools/`, `docs/` e `README.md` do publish.
 - **`llms.txt` / `llms-full.txt`:** contexto para agentes de IA.
-- **`site.webmanifest`:** metadados PWA (`theme_color: #0C0A23`).
+- **`site.webmanifest`:** metadados PWA (`theme_color: #f8f9fa`).
 - **JSON-LD (81 blocos, todos com JSON válido):**
 
 | Tipo | Onde |

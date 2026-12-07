@@ -28,7 +28,7 @@ Este repositório adota uma documentação modular projetada tanto para desenvol
 | Documento | Descrição e Finalidade |
 | :--- | :--- |
 | 🤖 [**`AGENTS.md`**](./AGENTS.md) | **Diretrizes para IA e Desenvolvedores:** Regras de ouro, protocolo de sincronização de docs, padrões de código (HTML/CSS/JS), tom de voz da marca, glossário terminológico, segurança e checklist pré-entrega. |
-| 📐 [**`SPEC.md`**](./SPEC.md) | **Especificação Técnica e de Produto:** Inventário de rotas, detalhamento das 13 seções do `index.html`, tokens do Design System v2, especificação dos scripts (`js/script.js` e `js/cookie-consent.js`), metadados SEO e template padrão para blog. |
+| 📐 [**`SPEC.md`**](./SPEC.md) | **Especificação Técnica e de Produto:** Inventário de rotas, detalhamento das 10 seções do `index.html`, tokens do Design System v3 (`--lp-*`), especificação dos scripts (`js/script.js` e `js/cookie-consent.js`), metadados SEO e template padrão para blog. |
 | 🏛 [**`DECISIONS.md`**](./DECISIONS.md) | **Registro de Decisões Técnicas:** Narrativa por tópicos justificando escolhas de engenharia e produto (Zero-Build vs. Frameworks, Funil via WhatsApp, conformidade LGPD, animações nativas). |
 | 🗺 [**`PLAN.md`**](./PLAN.md) | **Roadmap de Evolução:** Backlog priorizado com fases de curto, médio e longo prazo (testes E2E com Playwright, persistência de leads via Webhooks/Serverless, CMS Headless para o blog). |
 | 🔍 [**`llms.txt`**](./llms.txt) | **Contexto Sintético para IA:** Resumo executivo para consumo rápido por crawlers e assistentes de IA sobre os serviços e canais da Guadalupe Sistemas. |
@@ -41,7 +41,7 @@ Este repositório adota uma documentação modular projetada tanto para desenvol
 
 ```
 guadalupesistemas-lp/
-├── index.html                          # Home (13 seções)
+├── index.html                          # Home (10 blocos focados em conversão)
 │
 │   # Páginas-pilar (categoria e fundo de funil)
 ├── inteligencia-artificial-para-empresas/
@@ -66,12 +66,12 @@ guadalupesistemas-lp/
 ├── politica-de-privacidade/            # Conformidade LGPD
 ├── blog/                               # Índice + 13 artigos em 3 clusters
 │
-├── css/styles.css                      # Design System v2 (Violet/Elevate), 28 seções
+├── css/styles.css                      # Design System v3 (Light-First UI + Google Sans)
 ├── js/
 │   ├── script.js                       # Lógica interativa, animações e formulário
 │   ├── analytics.js                    # Camada de eventos (dataLayer + GA4)
 │   └── cookie-consent.js               # Banner LGPD, Consent Mode v2 e GA4
-├── assets/                             # Logos e imagem de compartilhamento
+├── assets/                             # Logos, fontes Google Sans e og-image
 │
 ├── partials/                           # FONTE ÚNICA de nav e footer
 │   ├── nav.html
