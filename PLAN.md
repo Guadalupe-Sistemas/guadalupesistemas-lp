@@ -87,10 +87,10 @@ Atualmente, se o usuário preencher o formulário mas fechar o navegador antes d
   Além desses: `scroll_90`, `click_whatsapp`, `click_diagnostico`, `click_case`, `blog_article_view`, `form_start`.
 - [x] **Consent Mode v2** declarado antes de qualquer tag do Google.
 - [x] **Origem do lead no WhatsApp:** todo link `wa.me` assinado com a página de origem; UTM da sessão persistidos.
-- [ ] **Registrar `page_group` como dimensão personalizada** no painel do GA4 — sem isso a dimensão não aparece nos relatórios.
-- [ ] **Marcar `generate_lead` e `click_whatsapp` como eventos-chave** no GA4.
+- [x] **Registrar `page_group` como dimensão personalizada** no painel do GA4 — sem isso a dimensão não aparece nos relatórios.
+- [x] **Marcar `generate_lead` e `click_whatsapp` como eventos-chave** no GA4.
 - [ ] **Criar o container do GTM** e preencher `GTM_ID` em `js/cookie-consent.js` (hoje vazio; o site funciona só com GA4).
-- [ ] **Verificar o domínio no Google Search Console** e enviar o `sitemap.xml`.
+- [x] **Verificar o domínio no Google Search Console** e enviar o `sitemap.xml`.
 - [ ] Criar funil de conversão personalizado no painel do Google Analytics 4.
 
 > Passo a passo completo em [`docs/analytics.md`](./docs/analytics.md).
