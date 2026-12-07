@@ -64,11 +64,14 @@ O site usa **URLs em pasta** (`/para-clinicas/` → `para-clinicas/index.html`).
 | `blog/como-transformar-planilha-em-sistema/index.html` | `/blog/como-transformar-planilha-em-sistema/` | Artigo — cluster Sistemas |
 | `blog/automacao-economia-de-horas/index.html` | `/blog/automacao-economia-de-horas/` | Artigo — Produtividade |
 | `blog/quando-investir-em-sistema-proprio/index.html` | `/blog/quando-investir-em-sistema-proprio/` | Artigo — Gestão |
+| `blog/como-automatizar-whatsapp-da-empresa/index.html` | `/blog/como-automatizar-whatsapp-da-empresa/` | Artigo — cluster WhatsApp |
+| `blog/integrar-crm-com-whatsapp/index.html` | `/blog/integrar-crm-com-whatsapp/` | Artigo — cluster WhatsApp / Automação |
+| `blog/sistema-para-clinica-pronto-ou-sob-medida/index.html` | `/blog/sistema-para-clinica-pronto-ou-sob-medida/` | Artigo — cluster Clínicas / Sistemas |
 | `blog/organizar-atendimento-whatsapp/index.html` | `/blog/organizar-atendimento-whatsapp/` | Artigo — Atendimento |
 | `blog/7-motivos-para-colocar-seus-dados-na-nuvem/index.html` | `/blog/7-motivos-.../` | Artigo — Tecnologia e Segurança |
 | `blog/seguranca-de-guardar-dados-na-nuvem/index.html` | `/blog/seguranca-.../` | Artigo — Tecnologia e Segurança |
 
-**Total: 37 páginas indexáveis.** `sitemap.xml` é gerado a partir da árvore de arquivos por `node tools/build-sitemap.mjs`.
+**Total: 40 páginas indexáveis.** `sitemap.xml` é gerado a partir da árvore de arquivos por `node tools/build-sitemap.mjs`.
 
 ### Malha de links dos clusters
 
@@ -76,10 +79,11 @@ Cada artigo linka a página-pilar correspondente no meio do texto, e cada pilar 
 
 | Cluster | Pilar | Artigos de apoio |
 | :--- | :--- | :--- |
-| Automação | `/solucoes/automacao-de-processos/` | `o-que-e-automacao-de-processos`, `processos-que-sua-empresa-pode-automatizar`, `como-calcular-roi-de-uma-automacao`, `automacao-substitui-funcionarios`, `automacao-economia-de-horas` |
+| Automação | `/solucoes/automacao-de-processos/` | `o-que-e-automacao-de-processos`, `processos-que-sua-empresa-pode-automatizar`, `como-calcular-roi-de-uma-automacao`, `automacao-substitui-funcionarios`, `automacao-economia-de-horas`, `integrar-crm-com-whatsapp` |
 | IA | `/inteligencia-artificial-para-empresas/` | `como-usar-ia-na-sua-empresa`, `quanto-custa-implementar-ia-em-uma-empresa` |
-| Sistemas | `/desenvolvimento-de-sistemas/` e `/quanto-custa-um-sistema-personalizado/` | `como-escolher-empresa-de-desenvolvimento-de-sistemas`, `como-transformar-planilha-em-sistema`, `quando-investir-em-sistema-proprio` |
-| WhatsApp | `/automacao-de-whatsapp/` | `organizar-atendimento-whatsapp` |
+| Sistemas | `/desenvolvimento-de-sistemas/` e `/quanto-custa-um-sistema-personalizado/` | `como-escolher-empresa-de-desenvolvimento-de-sistemas`, `como-transformar-planilha-em-sistema`, `quando-investir-em-sistema-proprio`, `sistema-para-clinica-pronto-ou-sob-medida` |
+| WhatsApp | `/automacao-de-whatsapp/` | `como-automatizar-whatsapp-da-empresa`, `integrar-crm-com-whatsapp`, `organizar-atendimento-whatsapp` |
+| Clínicas | `/para-clinicas/` | `sistema-para-clinica-pronto-ou-sob-medida` |
 
 ### Arquivos que NÃO são publicados
 
@@ -233,7 +237,7 @@ Node puro, sem dependências, **fora do deploy**. Rodar antes de todo commit:
 ## 🔍 6. Metadados, SEO e Arquivos Auxiliares
 
 - **`robots.txt`:** libera indexação geral, bloqueia `/partials/`, `/tools/` e `/docs/`, e aponta o sitemap.
-- **`sitemap.xml`:** 37 URLs, gerado por `tools/build-sitemap.mjs`. Prioridade derivada do tipo de página.
+- **`sitemap.xml`:** 40 URLs, gerado por `tools/build-sitemap.mjs`. Prioridade derivada do tipo de página.
 - **`vercel.json`:** 301 das 4 URLs `.html` antigas para as novas em pasta, `trailingSlash: true`, headers de segurança e cache longo para `/assets/`, `/css/` e `/js/`.
 - **`.vercelignore`:** remove `partials/`, `tools/`, `docs/` e `README.md` do publish.
 - **`llms.txt` / `llms-full.txt`:** contexto para agentes de IA.

@@ -135,6 +135,18 @@ Apenas resultados medidos em projetos entregues. Nomes de clientes não são div
 
 Índice: https://guadalupesistemas.com.br/blog/
 
+### Como automatizar o WhatsApp da sua empresa do jeito certo
+https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/
+- **Resumo:** explica por que menus numerados irritam o cliente, os três níveis de automação no WhatsApp (respostas rápidas, fluxos com regras e agente de IA), o que automatizar primeiro (primeira resposta fora do horário, confirmação de agenda, qualificação e follow-up), os riscos de conexões não oficiais versus WhatsApp Business API oficial e um roteiro de implantação em 4 passos.
+
+### Como integrar CRM e WhatsApp para não perder leads
+https://guadalupesistemas.com.br/blog/integrar-crm-com-whatsapp/
+- **Resumo:** aborda por que o CRM acaba abandonado quando exige digitação dupla, o que muda com o registro automático de leads e histórico centralizado, os três caminhos técnicos de integração (conector nativo, orquestração via API/webhooks e CRM sob medida), ganhos em qualificação e follow-up e quando vale construir sistema próprio.
+
+### Sistema para clínica: quando o pronto basta e quando falha
+https://guadalupesistemas.com.br/blog/sistema-para-clinica-pronto-ou-sob-medida/
+- **Resumo:** mostra quando um software médico de prateleira atende bem, os quatro gargalos comuns ao crescer (confirmação passiva, encaixe de cancelamentos, regras de escala/repasse e régua de retorno), o caminho do meio de acoplar automação e IA administrativa sobre a agenda atual, quando construir módulo sob medida e os limites clínicos e de LGPD.
+
 ### O que é automação de processos, na prática
 https://guadalupesistemas.com.br/blog/o-que-e-automacao-de-processos/
 - **Resumo:** definição sem jargão (software executando tarefa administrativa que segue sempre a mesma regra), as três partes de qualquer automação — gatilho, regras, ações —, o filtro de quatro perguntas para saber se um processo é automatizável, os quatro tipos que mais aparecem (rotina de calendário, transporte de dado entre sistemas, geração de documento, conferência e alerta) e os quatro limites: não organiza processo indefinido, não corrige dado errado na origem, não substitui julgamento e não é "ligar e esquecer".

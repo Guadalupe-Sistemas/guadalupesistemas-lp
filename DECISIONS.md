@@ -209,3 +209,18 @@ A versão anterior da home acumulava 14 blocos longos, com repetição dos mesmo
 2. **Enxugamento e Clareza da Copy na Home:**
    - Redução de 14 para 10 blocos focados em decisão, consolidando dores e cenários em `#cenarios`, demonstração prática em `#na-pratica` e métricas animadas + casos reais em `#casos` (mantendo `.numbers-section` e `.number-source`).
    - Preservação integral da regra de prova social verificável (Decisão 10), do H1 de entidade (Decisão 11) e da correspondência exata do `FAQPage` JSON-LD.
+
+---
+
+## 📈 13. Refino Semântico On-Page e Repriorização Editorial via Google Trends (Dezembro/2026)
+
+### Contexto
+Uma análise de tendências de busca no Brasil no Google Trends (dezembro/2026) revelou quatro distorções importantes entre o vocabulário técnico planejado anteriormente e o comportamento real do comprador B2B brasileiro:
+1. **Ruído acadêmico em `desenvolvimento de sistemas`:** picos recorrentes em janeiro/fevereiro associados a faculdades EAD (`unicesumar`, `studeo`, ADS) exigem qualificadores comerciais explícitos (`sob medida`, `para empresas`, `integração via API com ERP e CRM`).
+2. **Ruído de `engenharia de prompt` em `ia para engenharia`:** o termo genérico mistura desenvolvedores estudando *AI Engineering* com escritórios técnicos. A demanda B2B real do setor se concentra em `ia construção civil`, `sistema orçamento obras` e `gestão de documentos engenharia`.
+3. **Volume dominante de `sistema para clínica`:** no nicho saúde, `sistema para clínica` lidera amplamente a intenção de busca enquanto `ia para clínicas` cresce a partir de 2025/2026.
+4. **Migração no ecossistema de WhatsApp:** `automação comercial` caiu `-60%`, enquanto crescem `crm whatsapp` (`+200%`), `api whatsapp` (`+140%`), `whatsapp business api` (`+100%`), `n8n` / `make` / `kommo` (Breakout) e `manychat` (`+1.150%`).
+
+### Decisão & Racional
+- **Refino On-Page sem canibalização:** atualizaram-se títulos, descrições, cabeçalhos e FAQs espelhadas em `/para-clinicas/`, `/para-engenharia/`, `/automacao-de-whatsapp/` e `/desenvolvimento-de-sistemas/` para capturar os termos comerciais vencedores sem criar URLs concorrentes.
+- **Repriorização do roadmap do blog (`PLAN.md`):** as antigas Fases 4 e 5 foram reorganizadas em 4 ondas priorizadas por demanda real do mercado brasileiro, substituindo pautas em declínio (como *"Automação comercial"*) por temas de alta tração (`CRM + WhatsApp`, `API oficial`, `sistema para clínica`, `construção civil e documentos`).

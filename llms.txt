@@ -54,12 +54,18 @@ Cluster Sistemas:
 
 - [Como escolher uma empresa de desenvolvimento de sistemas](https://guadalupesistemas.com.br/blog/como-escolher-empresa-de-desenvolvimento-de-sistemas/)
 - [Como transformar uma planilha em sistema](https://guadalupesistemas.com.br/blog/como-transformar-planilha-em-sistema/)
+- [Sistema para clínica: quando o pronto basta e quando falha](https://guadalupesistemas.com.br/blog/sistema-para-clinica-pronto-ou-sob-medida/)
+
+Cluster WhatsApp e CRM:
+
+- [Como automatizar o WhatsApp da sua empresa do jeito certo](https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/)
+- [Como integrar CRM e WhatsApp para não perder leads](https://guadalupesistemas.com.br/blog/integrar-crm-com-whatsapp/)
+- [O guia simples para organizar o atendimento via WhatsApp](https://guadalupesistemas.com.br/blog/organizar-atendimento-whatsapp/)
 
 Demais artigos:
 
 - [Como a automação economiza dezenas de horas no mês](https://guadalupesistemas.com.br/blog/automacao-economia-de-horas/)
 - [Quando vale a pena investir em um sistema próprio para sua empresa?](https://guadalupesistemas.com.br/blog/quando-investir-em-sistema-proprio/)
-- [O guia simples para organizar o atendimento via WhatsApp](https://guadalupesistemas.com.br/blog/organizar-atendimento-whatsapp/)
 - [7 motivos para colocar seus dados na nuvem](https://guadalupesistemas.com.br/blog/7-motivos-para-colocar-seus-dados-na-nuvem/)
 - [A segurança de guardar os dados na nuvem](https://guadalupesistemas.com.br/blog/seguranca-de-guardar-dados-na-nuvem/)
 - [Índice do blog](https://guadalupesistemas.com.br/blog/)

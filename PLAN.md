@@ -188,37 +188,42 @@ O artigo "Sistema próprio ou software pronto?", previsto no plano original, foi
 
 ---
 
-## 📌 Fase 4: Cluster de Inteligência Artificial (Próxima)
+## 📌 Fase 4: Refino On-Page e Fila Editorial Guiada pelo Google Trends (Dezembro/2026)
 
-Títulos definidos, conteúdo a escrever. Todos linkam `/inteligencia-artificial-para-empresas/` no meio do texto e recebem link de volta pelo "Veja também" do pilar.
+Após varredura de buscas reais no Brasil via Google Trends (dezembro/2026), as pautas das antigas Fases 4 e 5 foram repriorizadas em **4 ondas** (ver Decisão 13 em [`DECISIONS.md`](./DECISIONS.md)). Termos com ruído acadêmico (`desenvolvimento de sistemas` genérico), técnico-programador (`ia para engenharia` isolado) ou em queda (`automação comercial`, -60%) foram substituídos por modificadores comerciais de alta intenção.
 
-- [ ] IA para atendimento: o que muda na prática
-- [ ] IA para vendas e follow-up
-- [ ] IA para clínicas: o que é permitido e o que não é
-- [ ] IA para engenharia: normas, propostas e acervo técnico
-- [ ] IA para análise de documentos
-- [ ] Como criar um agente de IA para a sua empresa
-- [ ] Assistente de IA empresarial: o que é e para que serve
-- [ ] IA generativa para empresas, sem hype
-- [ ] Automação com ChatGPT: até onde vai e onde para
-- [ ] IA para pequenas empresas: o que cabe no orçamento
-- [ ] Como treinar uma IA com os documentos da sua empresa
-- [ ] Os riscos de usar IA sem política interna
+### Refino On-Page das Páginas Existentes (Sprint 1)
+- [x] `/para-clinicas/`: reforço para `sistema para clínica`, `ia para clínicas` e FAQ de redução de faltas via WhatsApp.
+- [x] `/para-engenharia/`: ancoragem em `construção civil`, `orçamento de obras` e `gestão de documentos de engenharia`.
+- [x] `/automacao-de-whatsapp/`: cobertura de `WhatsApp Business API oficial`, `CRM + WhatsApp` e FAQ comparativa (`ManyChat`, `Kommo`, `n8n` vs. sob medida).
+- [x] `/desenvolvimento-de-sistemas/`: qualificadores B2B (`sistema sob medida para empresas`, `integração via API com ERP e CRM`).
 
-## 📌 Fase 5: Cluster de Automação e Sistemas
+### Onda 1 — Cluster WhatsApp, API e CRM (Maior tração imediata)
+Todos linkam `/automacao-de-whatsapp/`, `/solucoes/agentes-de-ia/` ou `/solucoes/automacao-de-processos/` e recebem link de volta pelo bloco "Veja também".
+- [x] Como automatizar o WhatsApp da sua empresa do jeito certo (`/blog/como-automatizar-whatsapp-da-empresa/`)
+- [ ] API Oficial do WhatsApp Business: quando a empresa precisa (`/blog/whatsapp-business-api-oficial-para-empresas/`)
+- [x] Como integrar CRM e WhatsApp para não perder leads (`/blog/integrar-crm-com-whatsapp/` — substitui *"Automação comercial: do lead ao fechamento"*)
+- [ ] Chatbot, ManyChat, n8n ou Agente de IA: o que escolher? (`/blog/chatbot-n8n-manychat-ou-agente-de-ia/`)
+- [ ] Quanto custa automatizar o WhatsApp e o atendimento? (`/blog/quanto-custa-automatizar-atendimento-whatsapp/` — linka para `/quanto-custa-um-sistema-personalizado/` sem repetir tabela de preços)
 
-- [ ] Automação de processos: guia completo para empresas (consolidação do cluster)
-- [ ] Quanto custa automatizar uma empresa
-- [ ] Automação de WhatsApp vale a pena?
-- [ ] Automação comercial: do lead ao fechamento
-- [ ] Automação financeira: conciliação e fechamento
-- [ ] Automação de cobrança sem desgastar o cliente
-- [ ] Automação de documentos e assinaturas
-- [ ] Como desenvolver um sistema de gestão
-- [ ] Sistema personalizado para pequenas empresas
-- [ ] Sistema web personalizado: quando o navegador basta
-- [ ] Desenvolvimento de software empresarial: como funciona um projeto
-- [ ] Como substituir vários sistemas por um só
+### Onda 2 — Cluster Clínicas e Saúde (Alto volume comercial)
+- [x] Sistema para clínica: quando o pronto basta e quando falha (`/blog/sistema-para-clinica-pronto-ou-sob-medida/`)
+- [ ] IA para clínicas: o que automatizar sem ferir regras éticas (`/blog/ia-para-clinicas-o-que-e-permitido/`)
+- [ ] Como reduzir faltas de pacientes com confirmação no WhatsApp (`/blog/como-reduzir-faltas-em-clinicas-com-whatsapp/`)
+
+## 📌 Fase 5: Ondas 3 e 4 — Engenharia, Documentos e Sistemas Sob Medida
+
+### Onda 3 — Cluster Engenharia, Construção Civil e Documentos
+- [ ] IA na construção civil e engenharia: aplicações reais (`/blog/ia-na-construcao-civil-e-engenharia/`)
+- [ ] Gestão de documentos e normas em escritórios de engenharia (`/blog/gestao-de-documentos-e-normas-em-engenharia/`)
+- [ ] Como acelerar orçamento de obras e propostas técnicas (`/blog/orcamento-de-obras-e-propostas-sem-retrabalho/`)
+
+### Onda 4 — Cluster Sistemas Sob Medida, RAG e Governança
+- [ ] Como usar IA para consultar documentos da sua empresa (`/blog/como-treinar-ia-com-documentos-da-empresa/`)
+- [ ] Sistema de gestão sob medida: quando compensa contratar (`/blog/sistema-de-gestao-sob-medida-para-pequenas-empresas/`)
+- [ ] Como integrar ERP, CRM e planilhas sem digitação dupla (`/blog/como-integrar-erp-crm-e-planilhas-via-api/`)
+- [ ] Riscos de usar IA na empresa sem política de dados e LGPD (`/blog/seguranca-e-lgpd-ao-usar-ia-na-empresa/`)
+- [ ] Backlog complementar (após validação no Search Console): automação financeira/cobrança, IA para vendas/follow-up, assistente de IA empresarial e automação com ChatGPT vs. sistemas integrados
 
 ## 📌 Fase 6: SEO Local por Cidade (Bloqueada por dados reais)
 

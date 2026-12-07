@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Como automatizar o WhatsApp da sua empresa sem perder o toque humano: o que dá para delegar ao fluxo, cuidados com a API oficial e quando usar IA.">
+    <!-- SEO & Open Graph -->
+    <meta name="keywords" content="como automatizar o whatsapp, automação para whatsapp, automação whatsapp business, agente de ia whatsapp, api oficial whatsapp">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Como automatizar o WhatsApp da sua empresa do jeito certo | Guadalupe Sistemas">
+    <meta property="og:description" content="Como automatizar o WhatsApp da sua empresa sem perder o toque humano: o que dá para delegar ao fluxo, cuidados com a API oficial e quando usar IA.">
+    <meta property="og:url" content="https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Guadalupe Sistemas">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://guadalupesistemas.com.br/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="article:published_time" content="2026-12-07T00:00:00-03:00">
+    <meta property="article:author" content="Ezequiel Campos">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Como automatizar o WhatsApp da sua empresa do jeito certo | Guadalupe Sistemas">
+    <meta name="twitter:description" content="Como automatizar o WhatsApp da sua empresa sem perder o toque humano: o que dá para delegar ao fluxo, cuidados com a API oficial e quando usar IA.">
+    <meta name="twitter:image" content="https://guadalupesistemas.com.br/assets/og-image.jpg">
+    <link rel="canonical" href="https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0C0A23">
+
+    <title>Como Automatizar o WhatsApp da Empresa | Guadalupe</title>
+
+    <!-- Dados estruturados (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Como automatizar o WhatsApp da sua empresa do jeito certo",
+        "description": "Como automatizar o WhatsApp da sua empresa sem perder o toque humano: o que dá para delegar ao fluxo, cuidados com a API oficial e quando usar IA.",
+        "image": "https://guadalupesistemas.com.br/assets/og-image.jpg",
+        "datePublished": "2026-12-07T00:00:00-03:00",
+        "dateModified": "2026-12-07T00:00:00-03:00",
+        "author": {
+            "@type": "Person",
+            "name": "Ezequiel Campos"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Guadalupe Sistemas",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://guadalupesistemas.com.br/assets/logo-completa.png"
+            }
+        },
+        "mainEntityOfPage": "https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://guadalupesistemas.com.br/" },
+            { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://guadalupesistemas.com.br/blog/" },
+            { "@type": "ListItem", "position": 3, "name": "Como automatizar o WhatsApp da sua empresa", "item": "https://guadalupesistemas.com.br/blog/como-automatizar-whatsapp-da-empresa/" }
+        ]
+    }
+    </script>
+
+    <!-- Consentimento + Google Analytics -->
+    <script src="/js/cookie-consent.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+    <!-- Ícones (Font Awesome - lazy) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+</head>
+
+<body>
+    <!-- gs:nav:start variant="solid" active="blog" -->
+    <nav class="navbar navbar-solid" id="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo" aria-label="Guadalupe Sistemas - Página Inicial">
+                <img src="/assets/logo-simbolo.png" alt="Guadalupe Sistemas" class="logo-icon" width="28" height="28">
+                <span class="logo-text">Guadalupe <strong>Sistemas</strong></span>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="/solucoes/" data-nav="solucoes">Soluções</a>
+                <a href="/para-clinicas/" data-nav="clinicas">Para Clínicas</a>
+                <a href="/para-engenharia/" data-nav="engenharia">Para Engenharia</a>
+                <a href="/diagnostico-de-ia/" data-nav="diagnostico">Diagnóstico</a>
+                <a href="/casos/" data-nav="casos">Casos</a>
+                <a href="/blog/" class="active" data-nav="blog">Blog</a>
+                <a href="/diagnostico-de-ia/" class="nav-mobile-cta" data-cta="diagnostico-mobile">Fazer diagnóstico <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <a href="/diagnostico-de-ia/" class="btn nav-cta" data-cta="diagnostico">Fazer diagnóstico <i class="fa-solid fa-arrow-right"></i></a>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menu de navegação"
+                aria-expanded="false" aria-controls="nav-links">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    <!-- gs:nav:end -->
+
+    <!-- ========== ARTIGO HERO ========== -->
+    <header class="article-hero">
+        <div class="container">
+            <div class="article-container">
+                <nav class="breadcrumbs" aria-label="Trilha de navegação">
+                    <ol>
+                        <li><a href="/">Início</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><span aria-current="page">Como automatizar o WhatsApp da empresa</span></li>
+                    </ol>
+                </nav>
+                <span class="blog-tag">WhatsApp e Atendimento</span>
+                <h1 class="article-title">Como automatizar o WhatsApp da sua empresa do jeito certo</h1>
+                <p class="article-subtitle">Automatizar não significa jogar o cliente em um menu infinito de "digite 1". Significa tirar a repetição da frente para a sua equipe atender melhor quem está pronto para fechar.</p>
+
+                <div class="article-meta">
+                    <div class="avatar-circle article-meta-avatar">EC</div>
+                    <div>
+                        <span class="article-author-name">Ezequiel Campos</span>
+                        <span class="article-post-date">Guadalupe Sistemas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== CORPO DO ARTIGO ========== -->
+    <main class="article-main">
+        <div class="container">
+            <div class="article-container">
+
+                <div class="article-toc">
+                    <h4>Encontre neste artigo</h4>
+                    <ul>
+                        <li><a href="#por-que-maioria-irrita">Por que a maioria das automações irrita o cliente</a></li>
+                        <li><a href="#tres-niveis">Os três níveis de automação no WhatsApp</a></li>
+                        <li><a href="#o-que-automatizar-primeiro">O que automatizar primeiro na prática</a></li>
+                        <li><a href="#api-oficial-vs-gambiarra">API oficial versus soluções não oficiais</a></li>
+                        <li><a href="#roteiro-implantacao">Roteiro em 4 passos para colocar no ar sem travar a equipe</a></li>
+                    </ul>
+                </div>
+
+                <div class="article-body">
+                    <h2 id="por-que-maioria-irrita">Por que a maioria das automações irrita o cliente</h2>
+                    <p>Quase todo empresário brasileiro já passou pela mesma experiência como consumidor: manda uma mensagem simples no WhatsApp de uma empresa e recebe um menu com oito opções numeradas. Escolhe uma, cai em outro submenu, não encontra o que precisa e desiste de comprar.</p>
+                    <p>Esse trauma faz muita gente achar que automatizar o WhatsApp afasta clientes. Na verdade, o que afasta é automatizar pensando apenas em barrar o contato, em vez de resolver o que a pessoa pediu rápido.</p>
+                    <p>Antes de ligar qualquer ferramenta, vale um passo anterior: se a sua empresa ainda atende em três celulares pessoais diferentes ou não sabe quais são as perguntas mais frequentes da semana, comece pelo guia de <a href="/blog/organizar-atendimento-whatsapp/">como organizar o atendimento no WhatsApp</a>. Automação em cima de processo solto só acelera o desencontro de informação.</p>
+
+                    <h2 id="tres-niveis">Os três níveis de automação no WhatsApp</h2>
+                    <p>Nem toda empresa precisa da solução mais sofisticada logo no primeiro mês. Em projetos reais, a automação de WhatsApp aparece em três degraus claros:</p>
+                    <h3>1. Respostas rápidas e mensagens automáticas do aplicativo</h3>
+                    <p>É o ponto de partida gratuito dentro do próprio WhatsApp Business: saudação inicial, aviso de ausência fora do expediente, etiquetas de estágio e atalhos de texto. Resolve operações com baixo volume diário atendidas por uma única pessoa, mas não integra com agenda, CRM nem permite vários atendentes organizados no mesmo número.</p>
+                    <h3>2. Fluxos de regras (confirmações, lembretes e triagem)</h3>
+                    <p>Aqui a automação deixa de viver apenas dentro do chat e passa a conversar com outros sistemas. Um lembrete de consulta dispara 24 horas antes do horário marcado; uma proposta enviada sem resposta gera um follow-up automático em dois dias; o lead preenche nome e cidade e cai direto no funil comercial.</p>
+                    <h3>3. Agente de IA conectado à operação</h3>
+                    <p>Em vez de obrigar o cliente a digitar "1" ou "2", um <a href="/solucoes/agentes-de-ia/">agente de IA</a> entende texto livre e áudio, responde dúvidas reais sobre serviços, endereço, convênios ou prazos, consulta horários disponíveis e transfere para uma pessoa com o resumo pronto quando há exceção ou negociação.</p>
+                    <blockquote>O cliente não se importa de ser atendido por uma automação às 22h. Ele se importa de ficar no vácuo até a manhã seguinte ou de receber uma resposta que não resolveu a dúvida dele.</blockquote>
+
+                    <h2 id="o-que-automatizar-primeiro">O que automatizar primeiro na prática</h2>
+                    <p>Na maioria das empresas de serviços, clínicas e escritórios técnicos, quatro fluxos devolvem horas de trabalho logo nas primeiras semanas:</p>
+                    <ul>
+                        <li><strong>Primeira resposta fora do horário:</strong> quem escreve à noite ou no fim de semana recebe a informação básica na hora e deixa os dados necessários para o retorno comercial pela manhã.</li>
+                        <li><strong>Confirmação e remarcação de agenda:</strong> em clínicas e consultórios, substituir ligações manuais por confirmação no WhatsApp economiza horas da recepção — por exemplo, 40 confirmações por dia a 3 minutos cada consomem 2 horas diárias, ou mais de 40 horas em um mês de 22 dias úteis.</li>
+                        <li><strong>Qualificação antes do vendedor:</strong> coletar tipo de serviço, urgência, cidade e contexto básico antes de acionar a equipe técnica evita que um especialista gaste tempo com contatos fora do perfil.</li>
+                        <li><strong>Follow-up de orçamentos parados:</strong> retomar quem pediu proposta e não respondeu, com limite de tentativas definido pela empresa.</li>
+                    </ul>
+                    <p>Por outro lado, existem assuntos que nunca devem ficar presos em automação: reclamações, negociações fora da tabela, situações urgentes e qualquer orientação clínica ou técnica que exija responsabilidade profissional. Nesses casos, a regra correta é identificar o contexto e transferir imediatamente para a fila humana com o histórico completo.</p>
+                    <p>Detalhamos exatamente essa fronteira na nossa página sobre <a href="/automacao-de-whatsapp/">automação de WhatsApp para empresas</a>.</p>
+
+                    <h2 id="api-oficial-vs-gambiarra">API oficial versus soluções não oficiais</h2>
+                    <p>Ao pesquisar como automatizar o WhatsApp, você vai encontrar ferramentas que conectam o número por QR Code simulando o WhatsApp Web e outras que usam a <strong>WhatsApp Business API oficial</strong> da Meta.</p>
+                    <p>A diferença não é detalhe técnico: ela impacta estabilidade e risco de bloqueio.</p>
+                    <ul>
+                        <li><strong>Conexões não oficiais (QR Code):</strong> costumam cair quando o celular perde bateria ou conexão, violam os termos da plataforma e ficam mais expostas a restrições de conta se houver picos de envio.</li>
+                        <li><strong>WhatsApp Business API oficial:</strong> roda direto na infraestrutura autorizada pela Meta, mantém histórico centralizado para toda a equipe, suporta modelos aprovados de mensagem ativa (como confirmações e avisos) e escala sem depender de um aparelho ligado na tomada.</li>
+                    </ul>
+                    <p>Se você envia mensagens proativas em volume — como confirmação diária de consultas ou avisos de cobrança — ou atende dezenas de leads por dia no número principal da marca, trabalhar sobre a API oficial evita o prejuízo de perder o número comercial.</p>
+
+                    <h2 id="roteiro-implantacao">Roteiro em 4 passos para colocar no ar sem travar a equipe</h2>
+                    <p>Projetos que dão certo raramente tentam automatizar toda a empresa na primeira semana. O caminho mais seguro segue quatro etapas:</p>
+                    <ol>
+                        <li><strong>Escolha um gargalo mensurável:</strong> comece pelo fluxo que hoje gera mais atraso ou perda de dinheiro — atendimento inicial noturno, confirmação de agenda ou registro de leads no CRM.</li>
+                        <li><strong>Baseie o roteiro nas conversas reais:</strong> leia as últimas 50 conversas do WhatsApp da empresa para usar o vocabulário que o cliente realmente digita, não termos internos do escritório.</li>
+                        <li><strong>Defina os gatilhos de transbordo humano:</strong> deixe explícito quando a automação para e chama alguém da equipe, garantindo que o atendente veja o resumo do que já foi conversado.</li>
+                        <li><strong>Acompanhe as primeiras semanas:</strong> revise transcrições reais para ajustar respostas imprecisas e medir quantos atendimentos foram resolvidos na ponta versus encaminhados.</li>
+                    </ol>
+                    <p class="article-highlight">Automação de WhatsApp bem feita funciona como uma recepção organizada: atende na hora, resolve o padrão sem erro e entrega o caso complexo para a pessoa certa, com tudo anotado.</p>
+                </div>
+
+                <div class="cta-box stack-block">
+                    <h3>Quer mapear o que dá para automatizar no seu WhatsApp?</h3>
+                    <p>No Diagnóstico de IA analisamos o volume de mensagens da sua operação, separamos o que é rotina repetitiva do que exige atendimento humano e desenhamos o fluxo ideal antes de construir.</p>
+                    <a href="/diagnostico-de-ia/" class="btn btn-primary-violet" data-cta="como-automatizar-whatsapp-final">Fazer meu diagnóstico</a>
+                </div>
+
+                <div class="article-share">
+                    <span class="article-share-label">Compartilhe este artigo</span>
+                    <div class="article-share-buttons">
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fguadalupesistemas.com.br%2Fblog%2Fcomo-automatizar-whatsapp-da-empresa%2F" target="_blank"
+                            rel="noopener noreferrer" class="article-share-btn article-share-icon"
+                            aria-label="Compartilhar no Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fguadalupesistemas.com.br%2Fblog%2Fcomo-automatizar-whatsapp-da-empresa%2F&amp;text=Como%20automatizar%20o%20WhatsApp%20da%20sua%20empresa%20do%20jeito%20certo" target="_blank"
+                            rel="noopener noreferrer" class="article-share-btn article-share-icon"
+                            aria-label="Compartilhar no X"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fguadalupesistemas.com.br%2Fblog%2Fcomo-automatizar-whatsapp-da-empresa%2F" target="_blank"
+                            rel="noopener noreferrer" class="article-share-btn article-share-icon"
+                            aria-label="Compartilhar no LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://api.whatsapp.com/send?text=Como%20automatizar%20o%20WhatsApp%20da%20sua%20empresa%20do%20jeito%20certo%20https%3A%2F%2Fguadalupesistemas.com.br%2Fblog%2Fcomo-automatizar-whatsapp-da-empresa%2F" target="_blank"
+                            rel="noopener noreferrer" class="article-share-btn article-share-icon"
+                            aria-label="Compartilhar no WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="article-author-bio">
+                    <div class="avatar-circle article-bio-avatar">EC</div>
+                    <div>
+                        <span class="article-author-label">Sobre o Autor</span>
+                        <h3>Ezequiel Campos</h3>
+                        <p>Especialista em tecnologia e soluções integradas. Através da Guadalupe Sistemas, busco descomplicar a transformação digital das empresas, implementando sistemas seguros e altamente escaláveis. Acredito que a tecnologia deve ser acessível, intuitiva e pensada para gerar resultados concretos para o seu negócio.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== POSTS RECOMENDADOS ========== -->
+    <section class="recommended-posts">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2><span class="title-light">Mais no</span> <span class="title-bold">nosso Blog</span></h2>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card reveal">
+                    <span class="blog-tag">WhatsApp e CRM</span>
+                    <h3>Como integrar CRM e WhatsApp para não perder leads</h3>
+                    <p>Como tirar o funil comercial da cabeça do vendedor e registrar cada contato automaticamente no CRM sem digitação dupla.</p>
+                    <a href="/blog/integrar-crm-com-whatsapp/" class="btn-link-arrow">Ler artigo <span class="arrow">↗</span></a>
+                </article>
+                <article class="blog-card reveal">
+                    <span class="blog-tag">Atendimento</span>
+                    <h3>O guia simples para organizar o atendimento via WhatsApp</h3>
+                    <p>Cinco passos, em ordem de esforço: número único, mapeamento das perguntas, fila de atendimento, automação e medição.</p>
+                    <a href="/blog/organizar-atendimento-whatsapp/" class="btn-link-arrow">Ler artigo <span class="arrow">↗</span></a>
+                </article>
+            </div>
+            <div class="recommended-posts-cta">
+                <a href="/blog/" class="btn btn-outline">Ver todos os artigos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- gs:footer:start -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="/" class="logo footer-logo">
+                        <img src="/assets/logo-simbolo.png" alt="Guadalupe Sistemas" class="logo-icon" width="24"
+                            height="24">
+                        <span class="logo-text">Guadalupe <strong>Sistemas</strong></span>
+                    </a>
+                    <p class="footer-tagline">IA, automação e sistemas sob medida para reduzir trabalho manual e organizar operações.</p>
+                    <p class="footer-region">Atendemos a partir do <a
+                            href="/automacao-e-sistemas-em-minas-gerais/">Centro-Oeste de Minas Gerais</a>, de forma
+                        remota, para empresas de todo o Brasil.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Soluções</h4>
+                    <ul>
+                        <li><a href="/solucoes/agentes-de-ia/">Agentes de IA</a></li>
+                        <li><a href="/solucoes/automacao-de-processos/">Automação de Processos</a></li>
+                        <li><a href="/automacao-de-whatsapp/">Automação de WhatsApp</a></li>
+                        <li><a href="/solucoes/assistente-de-conhecimento/">Assistente de Conhecimento</a></li>
+                        <li><a href="/solucoes/sistemas-sob-medida/">Sistemas Sob Medida</a></li>
+                        <li><a href="/solucoes/aplicativos/">Aplicativos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Para o seu problema</h4>
+                    <ul>
+                        <li><a href="/inteligencia-artificial-para-empresas/">IA para Empresas</a></li>
+                        <li><a href="/desenvolvimento-de-sistemas/">Desenvolvimento de Sistemas</a></li>
+                        <li><a href="/quanto-custa-um-sistema-personalizado/">Quanto custa um sistema?</a></li>
+                        <li><a href="/para-clinicas/">Para Clínicas</a></li>
+                        <li><a href="/para-engenharia/">Para Engenharia</a></li>
+                        <li><a href="/diagnostico-de-ia/">Diagnóstico de IA</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Guadalupe</h4>
+                    <ul>
+                        <li><a href="/casos/">Casos Reais</a></li>
+                        <li><a href="/sobre/">Sobre nós</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/automacao-e-sistemas-em-minas-gerais/">Onde atendemos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Fale Conosco</h4>
+                    <div class="footer-contact-item">
+                        <span>Nosso WhatsApp:</span>
+                        <a href="https://wa.me/5537998323232" target="_blank" rel="noopener noreferrer"
+                            data-wa-origin="footer">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>(37) 99832-3232</span>
+                        </a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span>Acompanhe:</span>
+                        <a href="https://instagram.com/guadalupesistemas" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>@guadalupesistemas</span>
+                        </a>
+                    </div>
+                    <ul class="footer-legal-links">
+                        <li><a href="/contato/">Fale com a equipe</a></li>
+                        <li><a href="/seguranca-e-lgpd/">Segurança e LGPD</a></li>
+                        <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span data-current-year>2026</span> Guadalupe Sistemas. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- gs:footer:end -->
+
+    <script src="/js/analytics.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
