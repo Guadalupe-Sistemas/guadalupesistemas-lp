@@ -224,3 +224,20 @@ Uma análise de tendências de busca no Brasil no Google Trends (dezembro/2026) 
 ### Decisão & Racional
 - **Refino On-Page sem canibalização:** atualizaram-se títulos, descrições, cabeçalhos e FAQs espelhadas em `/para-clinicas/`, `/para-engenharia/`, `/automacao-de-whatsapp/` e `/desenvolvimento-de-sistemas/` para capturar os termos comerciais vencedores sem criar URLs concorrentes.
 - **Repriorização do roadmap do blog (`PLAN.md`):** as antigas Fases 4 e 5 foram reorganizadas em 4 ondas priorizadas por demanda real do mercado brasileiro, substituindo pautas em declínio (como *"Automação comercial"*) por temas de alta tração (`CRM + WhatsApp`, `API oficial`, `sistema para clínica`, `construção civil e documentos`).
+
+---
+
+## 🛠️ 14. Otimização de Imagens WebP, Correção de 404s e Alinhamento com Dados Reais (Dezembro/2026)
+
+### Contexto
+A auditoria direta no Google Search Console e no Perfil da Empresa no Google revelou quatro oportunidades práticas imediatas:
+1. **6 URLs com `Não encontrado (404)` no Search Console:** links relativos históricos `politica-de-privacidade.html` rastreados sob subpastas (`/solucoes/...`, `/para-engenharia/...`, `/blog/...`, `/casos/...`).
+2. **Baixo CTR em páginas com impressões reais:** `/solucoes/sistemas-sob-medida/` (203 impressões, 1 clique) e `/diagnostico-de-ia/` (38 impressões, 0 cliques, busca `diagnóstico empresarial com ia`).
+3. **Imagens repetidas e PNG pesado:** todos os artigos compartilhavam `og-image.jpg` e todas as páginas carregavam `logo-simbolo.png` (93 KB) no nav e rodapé.
+4. **Perfil da Empresa no Google ativo sem endereço físico:** perfil verificado com `foundingDate` (`19/03/2022`), atendimento sem local físico e áreas de cobertura explícitas (`Brasil`, `Minas Gerais`, `São Paulo`, `Rio de Janeiro`).
+
+### Decisão & Racional
+- **Redirecionamento 301 curinga em `vercel.json`:** adicionada regra `/:path*/politica-de-privacidade.html → /politica-de-privacidade/` para zerar os 404s históricos.
+- **Refino de snippet para CTR:** ajustados `title` e `meta description` de `/solucoes/sistemas-sob-medida/` e `/diagnostico-de-ia/` às consultas reais observadas no Search Console.
+- **Capas individuais e WebP com `<picture>`:** geradas 28 capas `1200×630` próprias em `assets/blog/<slug>.{webp,jpg}` (JPG para Open Graph/WhatsApp/LinkedIn e WebP para renderização leve no artigo) e `logo-simbolo.webp` (3,6 KB) propagado via `partials/nav.html` e `partials/footer.html`.
+- **`ProfessionalService` alinhado ao Perfil Google:** incluídos `foundingDate`, `sameAs` com o link do Google Maps e `areaServed` cobrindo MG, SP, RJ e Brasil, preservando a ausência de endereço físico por ser operação remota sem ponto físico.

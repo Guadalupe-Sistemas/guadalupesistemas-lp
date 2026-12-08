@@ -9,6 +9,11 @@
       "permanent": true
     },
     {
+      "source": "/:path*/politica-de-privacidade.html",
+      "destination": "/politica-de-privacidade/",
+      "permanent": true
+    },
+    {
       "source": "/7-motivos-para-colocar-seus-dados-na-nuvem.html",
       "destination": "/blog/7-motivos-para-colocar-seus-dados-na-nuvem/",
       "permanent": true

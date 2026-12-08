@@ -135,6 +135,10 @@ a {
 
 ul { list-style: none; }
 
+picture {
+    display: contents;
+}
+
 img {
     max-width: 100%;
     height: auto;

@@ -36,9 +36,9 @@ gantt
 ## 📌 Fase 1: Performance, Acessibilidade e Testes E2E (Curto Prazo)
 
 ### 1.1. Otimização Avançada de Imagens e Ativos
-- [ ] **Conversão de Formatos:** Converter imagens PNG/JPG (`assets/logo-completa.png`, `og-image.jpg`, etc.) para formatos modernos **WebP** e **AVIF**, reduzindo o peso em até 60-70%.
-- [ ] **Tag `<picture>` e `srcset`:** Implementar carregamento responsivo para imagens de diferentes densidades de tela.
-- [ ] **Dimensões Explícitas:** Garantir `width` e `height` definidos em todas as tags `<img>` para zerar o CLS (*Cumulative Layout Shift*).
+- [x] **Conversão de Formatos:** `logo-simbolo.webp` (3,6 KB vs 93 KB PNG), `logo-completa.webp`, `og-image.webp` e capas dos 28 artigos geradas em **WebP** + JPG progressivo.
+- [x] **Tag `<picture>` e `srcset`:** `<picture>` com `source type="image/webp"` aplicada na navegação/rodapé de todas as páginas, nos logos da home e nas capas dos 28 artigos.
+- [x] **Dimensões Explícitas:** `width` e `height` definidos em todas as tags `<img>` (`28×28`, `24×24`, `20×20`, `16×16`, `14×14` e `1200×630` nas capas).
 
 ### 1.2. Suíte de Testes Automatizados E2E com Playwright
 Implementação de testes ponta a ponta sem alterar a natureza estática do site em produção:
@@ -144,7 +144,7 @@ Execução das Fases 1 e 2 da auditoria pública de 25/08/2026. O site saiu de 5
 ### Pendente de dados do cliente
 - [ ] Resolver os marcadores `<!-- TODO -->`, concentrados nas páginas de caso (porte, região, prazo, números antes/depois) e em `/seguranca-e-lgpd/` (8 confirmações técnicas: backup, criptografia, retenção, subprocessadores).
 - [ ] Substituir os relatos por depoimentos nominais, com autorização de uso de imagem.
-- [ ] Criar imagem de capa própria para cada artigo — hoje todos usam a imagem de marca.
+- [x] Criar imagem de capa própria para cada artigo — 28 capas `1200×630` geradas em `assets/blog/<slug>.{webp,jpg}`, aplicadas em `og:image`, `twitter:image`, JSON-LD e `.article-featured-image`.
 
 ---
 

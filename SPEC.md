@@ -251,7 +251,7 @@ Node puro, sem dependências, **fora do deploy**. Rodar antes de todo commit:
 
 - **`robots.txt`:** libera indexação geral, bloqueia `/partials/`, `/tools/` e `/docs/`, e aponta o sitemap.
 - **`sitemap.xml`:** 52 URLs, gerado por `tools/build-sitemap.mjs`. Prioridade derivada do tipo de página.
-- **`vercel.json`:** 301 das 4 URLs `.html` antigas para as novas em pasta, `trailingSlash: true`, headers de segurança e cache longo para `/assets/`, `/css/` e `/js/`.
+- **`vercel.json`:** 301 das 4 URLs `.html` antigas e da rota curinga `/:path*/politica-de-privacidade.html` para `/politica-de-privacidade/`, `trailingSlash: true`, headers de segurança e cache longo para `/assets/`, `/css/` e `/js/`.
 - **`.vercelignore`:** remove `partials/`, `tools/`, `docs/` e `README.md` do publish.
 - **`llms.txt` / `llms-full.txt`:** contexto para agentes de IA.
 - **`site.webmanifest`:** metadados PWA (`theme_color: #f8f9fa`).
