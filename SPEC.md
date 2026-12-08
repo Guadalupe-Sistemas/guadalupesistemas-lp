@@ -72,11 +72,18 @@ O site usa **URLs em pasta** (`/para-clinicas/` → `para-clinicas/index.html`).
 | `blog/sistema-para-clinica-pronto-ou-sob-medida/index.html` | `/blog/sistema-para-clinica-pronto-ou-sob-medida/` | Artigo — cluster Clínicas / Sistemas |
 | `blog/ia-para-clinicas-o-que-e-permitido/index.html` | `/blog/ia-para-clinicas-o-que-e-permitido/` | Artigo — cluster Clínicas / IA |
 | `blog/como-reduzir-faltas-em-clinicas-com-whatsapp/index.html` | `/blog/como-reduzir-faltas-em-clinicas-com-whatsapp/` | Artigo — cluster Clínicas |
+| `blog/ia-na-construcao-civil-e-engenharia/index.html` | `/blog/ia-na-construcao-civil-e-engenharia/` | Artigo — cluster Engenharia |
+| `blog/gestao-de-documentos-e-normas-em-engenharia/index.html` | `/blog/gestao-de-documentos-e-normas-em-engenharia/` | Artigo — cluster Engenharia / Conhecimento |
+| `blog/orcamento-de-obras-e-propostas-sem-retrabalho/index.html` | `/blog/orcamento-de-obras-e-propostas-sem-retrabalho/` | Artigo — cluster Engenharia |
+| `blog/como-treinar-ia-com-documentos-da-empresa/index.html` | `/blog/como-treinar-ia-com-documentos-da-empresa/` | Artigo — cluster Conhecimento / IA |
+| `blog/sistema-de-gestao-sob-medida-para-pequenas-empresas/index.html` | `/blog/sistema-de-gestao-sob-medida-para-pequenas-empresas/` | Artigo — cluster Sistemas |
+| `blog/como-integrar-erp-crm-e-planilhas-via-api/index.html` | `/blog/como-integrar-erp-crm-e-planilhas-via-api/` | Artigo — cluster Sistemas / Automação |
+| `blog/seguranca-e-lgpd-ao-usar-ia-na-empresa/index.html` | `/blog/seguranca-e-lgpd-ao-usar-ia-na-empresa/` | Artigo — cluster Segurança e LGPD |
 | `blog/organizar-atendimento-whatsapp/index.html` | `/blog/organizar-atendimento-whatsapp/` | Artigo — Atendimento |
 | `blog/7-motivos-para-colocar-seus-dados-na-nuvem/index.html` | `/blog/7-motivos-.../` | Artigo — Tecnologia e Segurança |
 | `blog/seguranca-de-guardar-dados-na-nuvem/index.html` | `/blog/seguranca-.../` | Artigo — Tecnologia e Segurança |
 
-**Total: 45 páginas indexáveis.** `sitemap.xml` é gerado a partir da árvore de arquivos por `node tools/build-sitemap.mjs`.
+**Total: 52 páginas indexáveis.** `sitemap.xml` é gerado a partir da árvore de arquivos por `node tools/build-sitemap.mjs`.
 
 ### Malha de links dos clusters
 
@@ -84,11 +91,12 @@ Cada artigo linka a página-pilar correspondente no meio do texto, e cada pilar 
 
 | Cluster | Pilar | Artigos de apoio |
 | :--- | :--- | :--- |
-| Automação | `/solucoes/automacao-de-processos/` | `o-que-e-automacao-de-processos`, `processos-que-sua-empresa-pode-automatizar`, `como-calcular-roi-de-uma-automacao`, `automacao-substitui-funcionarios`, `automacao-economia-de-horas`, `integrar-crm-com-whatsapp` |
-| IA | `/inteligencia-artificial-para-empresas/` | `como-usar-ia-na-sua-empresa`, `quanto-custa-implementar-ia-em-uma-empresa`, `ia-para-clinicas-o-que-e-permitido` |
-| Sistemas | `/desenvolvimento-de-sistemas/` e `/quanto-custa-um-sistema-personalizado/` | `como-escolher-empresa-de-desenvolvimento-de-sistemas`, `como-transformar-planilha-em-sistema`, `quando-investir-em-sistema-proprio`, `sistema-para-clinica-pronto-ou-sob-medida` |
+| Automação | `/solucoes/automacao-de-processos/` | `o-que-e-automacao-de-processos`, `processos-que-sua-empresa-pode-automatizar`, `como-calcular-roi-de-uma-automacao`, `automacao-substitui-funcionarios`, `automacao-economia-de-horas`, `integrar-crm-com-whatsapp`, `como-integrar-erp-crm-e-planilhas-via-api` |
+| IA & Conhecimento | `/inteligencia-artificial-para-empresas/` e `/solucoes/assistente-de-conhecimento/` | `como-usar-ia-na-sua-empresa`, `quanto-custa-implementar-ia-em-uma-empresa`, `ia-para-clinicas-o-que-e-permitido`, `como-treinar-ia-com-documentos-da-empresa`, `seguranca-e-lgpd-ao-usar-ia-na-empresa` |
+| Sistemas | `/desenvolvimento-de-sistemas/` e `/quanto-custa-um-sistema-personalizado/` | `como-escolher-empresa-de-desenvolvimento-de-sistemas`, `como-transformar-planilha-em-sistema`, `quando-investir-em-sistema-proprio`, `sistema-para-clinica-pronto-ou-sob-medida`, `sistema-de-gestao-sob-medida-para-pequenas-empresas`, `como-integrar-erp-crm-e-planilhas-via-api` |
 | WhatsApp | `/automacao-de-whatsapp/` | `como-automatizar-whatsapp-da-empresa`, `whatsapp-business-api-oficial-para-empresas`, `integrar-crm-com-whatsapp`, `chatbot-n8n-manychat-ou-agente-de-ia`, `quanto-custa-automatizar-atendimento-whatsapp`, `organizar-atendimento-whatsapp` |
 | Clínicas | `/para-clinicas/` | `sistema-para-clinica-pronto-ou-sob-medida`, `ia-para-clinicas-o-que-e-permitido`, `como-reduzir-faltas-em-clinicas-com-whatsapp` |
+| Engenharia | `/para-engenharia/` | `ia-na-construcao-civil-e-engenharia`, `gestao-de-documentos-e-normas-em-engenharia`, `orcamento-de-obras-e-propostas-sem-retrabalho` |
 
 ### Arquivos que NÃO são publicados
 
@@ -242,7 +250,7 @@ Node puro, sem dependências, **fora do deploy**. Rodar antes de todo commit:
 ## 🔍 6. Metadados, SEO e Arquivos Auxiliares
 
 - **`robots.txt`:** libera indexação geral, bloqueia `/partials/`, `/tools/` e `/docs/`, e aponta o sitemap.
-- **`sitemap.xml`:** 45 URLs, gerado por `tools/build-sitemap.mjs`. Prioridade derivada do tipo de página.
+- **`sitemap.xml`:** 52 URLs, gerado por `tools/build-sitemap.mjs`. Prioridade derivada do tipo de página.
 - **`vercel.json`:** 301 das 4 URLs `.html` antigas para as novas em pasta, `trailingSlash: true`, headers de segurança e cache longo para `/assets/`, `/css/` e `/js/`.
 - **`.vercelignore`:** remove `partials/`, `tools/`, `docs/` e `README.md` do publish.
 - **`llms.txt` / `llms-full.txt`:** contexto para agentes de IA.

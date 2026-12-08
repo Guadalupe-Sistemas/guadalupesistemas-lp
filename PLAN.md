@@ -214,15 +214,15 @@ Todos linkam `/automacao-de-whatsapp/`, `/solucoes/agentes-de-ia/` ou `/solucoes
 ## 📌 Fase 5: Ondas 3 e 4 — Engenharia, Documentos e Sistemas Sob Medida
 
 ### Onda 3 — Cluster Engenharia, Construção Civil e Documentos
-- [ ] IA na construção civil e engenharia: aplicações reais (`/blog/ia-na-construcao-civil-e-engenharia/`)
-- [ ] Gestão de documentos e normas em escritórios de engenharia (`/blog/gestao-de-documentos-e-normas-em-engenharia/`)
-- [ ] Como acelerar orçamento de obras e propostas técnicas (`/blog/orcamento-de-obras-e-propostas-sem-retrabalho/`)
+- [x] IA na construção civil e engenharia: aplicações reais (`/blog/ia-na-construcao-civil-e-engenharia/`)
+- [x] Gestão de documentos e normas em escritórios de engenharia (`/blog/gestao-de-documentos-e-normas-em-engenharia/`)
+- [x] Como acelerar orçamento de obras e propostas técnicas (`/blog/orcamento-de-obras-e-propostas-sem-retrabalho/`)
 
 ### Onda 4 — Cluster Sistemas Sob Medida, RAG e Governança
-- [ ] Como usar IA para consultar documentos da sua empresa (`/blog/como-treinar-ia-com-documentos-da-empresa/`)
-- [ ] Sistema de gestão sob medida: quando compensa contratar (`/blog/sistema-de-gestao-sob-medida-para-pequenas-empresas/`)
-- [ ] Como integrar ERP, CRM e planilhas sem digitação dupla (`/blog/como-integrar-erp-crm-e-planilhas-via-api/`)
-- [ ] Riscos de usar IA na empresa sem política de dados e LGPD (`/blog/seguranca-e-lgpd-ao-usar-ia-na-empresa/`)
+- [x] Como usar IA para consultar documentos da sua empresa (`/blog/como-treinar-ia-com-documentos-da-empresa/`)
+- [x] Sistema de gestão sob medida: quando compensa contratar (`/blog/sistema-de-gestao-sob-medida-para-pequenas-empresas/`)
+- [x] Como integrar ERP, CRM e planilhas sem digitação dupla (`/blog/como-integrar-erp-crm-e-planilhas-via-api/`)
+- [x] Riscos de usar IA na empresa sem política de dados e LGPD (`/blog/seguranca-e-lgpd-ao-usar-ia-na-empresa/`)
 - [ ] Backlog complementar (após validação no Search Console): automação financeira/cobrança, IA para vendas/follow-up, assistente de IA empresarial e automação com ChatGPT vs. sistemas integrados
 
 ## 📌 Fase 6: SEO Local por Cidade (Bloqueada por dados reais)

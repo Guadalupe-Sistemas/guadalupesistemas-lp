@@ -135,6 +135,34 @@ Apenas resultados medidos em projetos entregues. Nomes de clientes não são div
 
 Índice: https://guadalupesistemas.com.br/blog/
 
+### IA na construção civil e engenharia: aplicações reais
+https://guadalupesistemas.com.br/blog/ia-na-construcao-civil-e-engenharia/
+- **Resumo:** apresenta quatro aplicações práticas de IA e automação em construtoras e escritórios de engenharia — busca no acervo técnico, primeira versão de propostas, diário de obra (RDO) e triagem no CRM — preservando cálculo, ART/RRT e softwares CAD/BIM com a equipe técnica.
+
+### Gestão de documentos e normas em escritórios de engenharia
+https://guadalupesistemas.com.br/blog/gestao-de-documentos-e-normas-em-engenharia/
+- **Resumo:** diferencia controle de versão de pranchas/documentos de busca semântica (RAG) em memoriais, contratos e normas técnicas licenciadas, exigindo citação de fonte, permissões por equipe e OCR para PDFs escaneados.
+
+### Como acelerar orçamento de obras e propostas técnicas
+https://guadalupesistemas.com.br/blog/orcamento-de-obras-e-propostas-sem-retrabalho/
+- **Resumo:** mostra como separar a decisão técnica de custos da montagem burocrática da proposta, conectando briefing, modelos aprovados, planilhas de orçamento e follow-up automático no CRM.
+
+### Como usar IA para consultar documentos da sua empresa
+https://guadalupesistemas.com.br/blog/como-treinar-ia-com-documentos-da-empresa/
+- **Resumo:** explica por que empresas usam bases privadas via RAG em vez de retreinar modelos do zero, lista os acervos de retorno mais rápido e aponta quatro armadilhas técnicas (versões obsoletas, OCR, tabelas e falta de fonte citada).
+
+### Sistema de gestão sob medida: quando compensa contratar
+https://guadalupesistemas.com.br/blog/sistema-de-gestao-sob-medida-para-pequenas-empresas/
+- **Resumo:** define quando o software pronto trava por planilhas paralelas ou regras próprias, orienta começar pelo módulo crítico em 4 a 12 semanas e explica quando sistema web no navegador basta versus aplicativo móvel.
+
+### Como integrar ERP, CRM e planilhas sem digitação dupla
+https://guadalupesistemas.com.br/blog/como-integrar-erp-crm-e-planilhas-via-api/
+- **Resumo:** traduz APIs e webhooks para gestores, detalha quatro pontes comuns (WhatsApp → CRM → ERP → Painel), trata alternativas quando o sistema legado não tem API aberta e lista cuidados de confiabilidade.
+
+### Riscos de usar IA na empresa sem política de dados e LGPD
+https://guadalupesistemas.com.br/blog/seguranca-e-lgpd-ao-usar-ia-na-empresa/
+- **Resumo:** aborda o risco da "IA invisível" em contas pessoais gratuitas, os impactos da LGPD (minimização, controle de acesso e transparência) e propõe cinco regras objetivas de política interna para substituir o improviso.
+
 ### API Oficial do WhatsApp Business: quando a empresa precisa
 https://guadalupesistemas.com.br/blog/whatsapp-business-api-oficial-para-empresas/
 - **Resumo:** diferencia o aplicativo gratuito, conexões não oficiais por QR Code e a WhatsApp Business API oficial da Meta; lista cinco sinais para migrar, explica janela de 24 horas e templates aprovados, e aponta cuidados práticos na migração do número comercial.
